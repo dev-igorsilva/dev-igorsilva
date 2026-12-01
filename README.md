@@ -28,7 +28,7 @@ No dia a dia, uno a teoria da faculdade à prática por meio de projetos pessoai
         <li>🎓 Formação: Graduando em Ciência da Computação</li>
         <li>🚀 Por aqui você encontra: Meus estudos, experimentos e projetos práticos de desenvolvimento</li>
         <li>🌱 Mentalidade: Evolução contínua, aprendendo a cada desafio e código escrito</li>
-        <li>💻 Principais tecnologias: C#, JavaScript, SQL, Power BI, Git</li>
+        <li>💻 Principais tecnologias: C#, JavaScript, Power Apps, Power BI, SQL, Git</li>
         <li>🤝 Vamos nos conectar: Veja meu <a href="https://www.linkedin.com/in/igor-silva-435414238/">LinkedIn</a> | Acesse meu <a href="https://igorsilva.netlify.app/">Portfólio</a></li>
     </ul>
 </details>
@@ -47,6 +47,22 @@ No dia a dia, uno a teoria da faculdade à prática por meio de projetos pessoai
 />
 <img 
     align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"   
+/>
+<img 
+    align="left" 
+    alt="Power Apps" 
+    title="Power Apps"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://img.icons8.com/fluency/48/microsoft-power-apps-2020.png"   
+/>
+<img 
+    align="left" 
     alt="HTML"
     title="HTML" 
     width="30px" 
@@ -60,14 +76,6 @@ No dia a dia, uno a teoria da faculdade à prática por meio de projetos pessoai
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"   
 />
 <!-- <img 
     align="left" 
