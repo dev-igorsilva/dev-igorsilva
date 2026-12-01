@@ -1,7 +1,8 @@
 <div align="center">
 
-# 👨🏻‍💻 IGOR SILVA
+# IGOR SILVA
 
+**`Desenvolvedor Dynamics 365`**
 **`Estudante de Programação`**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-silva-435414238/)
@@ -11,47 +12,39 @@
 
 ---
 ## Resumo
-Me chamo Igor Pedro da Silva, tenho 20 anos e sou natural do interior de São Paulo. Atualmente estudo Ciência da Computação na faculdade presencial e faço mini projetos estudando em casa. Tenho experiência em escritório com pacote Office com destaque para Excel e Power BI usando SQL. Aqui no meu perfil compartilho o que eu estudo e meus projetos, e busco todo dia evoluir e aprender com os erros e acertos.
+#### Olá, sou o Igor 👋
+
+Curso **Ciência da Computação** e atuo como estagiário de TI, trabalhando como desenvolvedor **Dynamics 365 CRM** com foco em **customização de processos, automações e soluções de negócio**.
+No dia a dia, uno a teoria da faculdade à prática por meio de projetos pessoais que fortalecem meu raciocínio lógico e técnico, e minha capacidade de resolver problemas reais. Aqui no meu perfil compartilho o que eu estudo e meus projetos, buscando todo dia evoluir e aprender com os erros e acertos.
 
 <details>
     <summary>
         <samp>
-            <b>Mais sobre mim</b>
+            <b>Veja mais sobre mim</b>
         </samp>
     </summary>
     <ul>
-        <li>🎓 Cursando graduação em Ciência da Computação</li>
-        <li>🎯 Faço sites e aplicativos para pessoas e destacar suas empresas</li>
-        <li>📚 Habilidade em Python | JAVA | html | css | JavaScript | Power BI | MySQL | Excel</li>
-        <li>💬 Se tiver alguma duvida, entre em contato pelo email!</li>
-        <li>🧠 Estudando com foco em estagiar na área de TI</li>
+        <li>💼 Atuação atual: Estagiário de TI | Desenvolvedor Dynamics 365 CRM</li>
+        <li>🎓 Formação: Graduando em Ciência da Computação</li>
+        <li>🚀 Por aqui você encontra: Meus estudos, experimentos e projetos práticos de desenvolvimento</li>
+        <li>🌱 Mentalidade: Evolução contínua, aprendendo a cada desafio e código escrito</li>
+        <li>💻 Principais tecnologias: C#, JavaScript, SQL, Power BI, Git</li>
+        <li>🤝 Vamos nos conectar: Veja meu <a href="https://www.linkedin.com/in/igor-silva-435414238/">LinkedIn</a> | Acesse meu <a href="https://igorsilva.netlify.app/">Portfólio</a></li>
     </ul>
-</details>
-
-<details>
-    <summary>
-        <samp>
-            <b>Redes Sociais e Contato</b>
-        </samp>
-    </summary>
-
-<br>
-
-<p>
-  <a href="https://www.instagram.com/igorr_silv4/" alt="Instagram" title="Instagram"><img width="32px" src="https://www.svgrepo.com/show/303154/instagram-2016-logo.svg"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://www.linkedin.com/in/igor-silva-435414238/"><img width="32px" alt="LinkedIn" title="LinkedIn" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://www.youtube.com/@noxe9251" alt="Youtube" title="Canal do Youtube"><img width="32px" src="https://www.svgrepo.com/show/475700/youtube-color.svg"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-</p>
-
 </details>
 
 ---
 
-### 🤖 Linguagens e Softwares que domino:
+### 🤖 Minhas Hard Skills & Soft Skills:
 
+<img
+    align="left"
+    alt="C#"
+    title="C#"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+/>
 <img 
     align="left" 
     alt="HTML"
